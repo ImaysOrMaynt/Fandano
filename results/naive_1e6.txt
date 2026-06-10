@@ -1,0 +1,5 @@
+N = 1000000
+solutions found: 2818   first few: [108, 540, 756, 1188, 1404, 1836, 2052, 2484, 3132, 3348, 3780, 3996]
+solutions not == 108 (mod 216): []
+solution set == {108*s : s squarefree, gcd(s,6)=1} ? True
+PASS: every solution is 108*s with s squarefree coprime to 6 (hence == 108 mod 216), and conversely.

@@ -1,0 +1,5 @@
+X = 1.000e+12 = 1000000000000
+cores found (powerful K <= X with R(K) = 2):
+  K = 108 = 2^2 * 3^3
+stats: nodes=2706 solo_factorisations=909 max_regular_loop=52 time=0.02s
+RESULT: PASS — unique core 108 = 2^2 * 3^3; hence every solution n <= X is 108*s (s squarefree, gcd(s,6)=1), so n == 108 (mod 216).

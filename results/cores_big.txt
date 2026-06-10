@@ -1,0 +1,24 @@
+X = 1.000e+15 = 1000000000000000
+cores found (powerful K <= X with R(K) = 2):
+  K = 108 = 2^2 * 3^3
+stats: nodes=18155 solo_factorisations=6281 max_regular_loop=166 time=0.17s
+RESULT: PASS — unique core 108 = 2^2 * 3^3; hence every solution n <= X is 108*s (s squarefree, gcd(s,6)=1), so n == 108 (mod 216).
+---
+X = 1.000e+18 = 1000000000000000000
+cores found (powerful K <= X with R(K) = 2):
+  K = 108 = 2^2 * 3^3
+stats: nodes=131549 solo_factorisations=45340 max_regular_loop=467 time=1.98s
+RESULT: PASS — unique core 108 = 2^2 * 3^3; hence every solution n <= X is 108*s (s squarefree, gcd(s,6)=1), so n == 108 (mod 216).
+---
+X = 1.000e+21 = 1000000000000000000000
+cores found (powerful K <= X with R(K) = 2):
+  K = 108 = 2^2 * 3^3
+stats: nodes=1025937 solo_factorisations=355879 max_regular_loop=1830 time=27.77s
+RESULT: PASS — unique core 108 = 2^2 * 3^3; hence every solution n <= X is 108*s (s squarefree, gcd(s,6)=1), so n == 108 (mod 216).
+---
+X = 1.000e+24 = 1000000000000000000000000
+cores found (powerful K <= X with R(K) = 2):
+  K = 108 = 2^2 * 3^3
+stats: nodes=8069159 solo_factorisations=2809573 max_regular_loop=6274 time=446.14s
+RESULT: PASS — unique core 108 = 2^2 * 3^3; hence every solution n <= X is 108*s (s squarefree, gcd(s,6)=1), so n == 108 (mod 216).
+---

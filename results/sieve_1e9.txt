@@ -1,0 +1,7 @@
+N = 1000000000
+solutions of sigma(n) = 2*usigma(n): 2814485
+expected |{108*s : s squarefree, gcd(s,6)=1}|: 2814485
+violations of n == 108 mod 216: 0
+violations of 108*squarefree form: 0
+PASS: all solutions <= N are 108*s, s squarefree coprime to 6.
+exit: 0
